@@ -23,7 +23,7 @@
 | **Tails of Iron** | <img src="assets/tails_of_iron.jpg" width="130" /> | **أحدث إصدار (Build 20410601)** | رسمية (Steam) | **113 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Tails_of_Iron_Arabic.zip) |
 | **Anomaly Agent** | <img src="assets/anomaly_agent.jpg" width="130" /> | **v1.1.0.07 (Build 15689795)** | رسمية (Steam) | **249 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Anomaly_Agent_Arabic.zip) |
 | **Anomaly President** | <img src="assets/anomaly_president.jpg" width="130" /> | **v0.5.0 (v0.5.0.11)** | مكركة (GameDrive.org) | **298 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Anomaly_President_Arabic.zip) |
-| **Pokémon Pokopia** | — | **v3.0.0 (Recompia)** | Switch 2 (Recompia) | **39.5 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Pokopia-Arabic-v1.0-Recompia.zip) |
+| **Pokémon Pokopia** | <img src="assets/pokemon_pokopia.jpg" width="130" /> | **v3.0.0 (Recompia)** | Switch 2 (Recompia) | **39.5 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Pokopia-Arabic-v1.0-Recompia.zip) |
 
 ---
 
