@@ -24,6 +24,7 @@
 | **Anomaly Agent** | <img src="assets/anomaly_agent.jpg" width="130" /> | **v1.1.0.07 (Build 15689795)** | رسمية (Steam) | **249 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Anomaly_Agent_Arabic.zip) |
 | **Anomaly President** | <img src="assets/anomaly_president.jpg" width="130" /> | **v0.5.0 (v0.5.0.11)** | مكركة (GameDrive.org) | **298 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Anomaly_President_Arabic.zip) |
 | **Pokémon Pokopia** | <img src="assets/pokemon_pokopia.jpg" width="130" /> | **v3.0.0 (Recompia)** | Switch 2 (Recompia) | **39.5 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Pokopia-Arabic-v1.0-Recompia.zip) |
+| **Tales of Vesperia: Definitive Edition** | <img src="assets/tales_of_vesperia.jpg" width="130" /> | **Definitive Edition** | مكركة (ElAmigos) | **38.2 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Tales_of_Vesperia_DE_Arabic.zip) |
 
 ---
 
@@ -83,6 +84,19 @@
 * **الإصدار المتوافق**: `v3.0.0` (`0400A3A01EE4C000`).
 * **المصدر المجرب**: Recompia (Switch 2).
 * **التحميل**: [Pokopia-Arabic-v1.0-Recompia.zip](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Pokopia-Arabic-v1.0-Recompia.zip)
+
+---
+
+### 6. Tales of Vesperia: Definitive Edition
+* **الوصف**: تعريب شامل للعبة **Tales of Vesperia: Definitive Edition** يشمل القوائم والعناصر والمهارات ونصوص القصة والحوارات.
+* **الإصدار المتوافق**: Definitive Edition.
+* **المصدر المجرب**: **مكركة (ElAmigos)**.
+* **المميزات**:
+  * تثبيت ذكي وخفيف يعدّل فقط شرائح الخط العربي داخل `UI.svo` (بحجم **38.2 MB** بدل رفع ملفات اللعبة الكاملة).
+  * إصلاح مشكلة الخطوط الأفقية فوق الحروف العربية (تنظيف الشرائح البيضاء في `BC7`).
+  * تحسين تشابك وترابط الحروف العربية في المحادثات الجانبية والحوارات (`FontTex*.qfn`).
+  * نسخ احتياطي واستعادة للأصل بضغطة زر واحدة داخل `_ArabicBackup`.
+* **التحميل**: [Tales_of_Vesperia_DE_Arabic.zip](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Tales_of_Vesperia_DE_Arabic.zip)
 
 ---
 
