@@ -7,9 +7,9 @@
 
 **تعريبات عربية متقنة وشاملة للألعاب مع برامج تثبيت ذكية وسهلة بضغطة زر واحدة.**
 
-[![GitHub Release](https://img.shields.io/github/v/release/9jfcc/Ta3reebat?style=for-the-badge&color=0ea5e9&label=%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1)](https://github.com/9jfcc/Ta3reebat/releases)
-[![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge)](https://github.com/9jfcc/Ta3reebat)
-[![License](https://img.shields.io/badge/Status-100%25%20Free-green?style=for-the-badge)](https://github.com/9jfcc/Ta3reebat)
+[![GitHub Release](https://img.shields.io/github/v/release/9jfcc/9jfcc-Arabic-Games?style=for-the-badge&color=0ea5e9&label=%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1)](https://github.com/9jfcc/9jfcc-Arabic-Games/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge)](https://github.com/9jfcc/9jfcc-Arabic-Games)
+[![License](https://img.shields.io/badge/Status-100%25%20Free-green?style=for-the-badge)](https://github.com/9jfcc/9jfcc-Arabic-Games)
 
 ---
 
@@ -19,12 +19,12 @@
 
 | اللعبة | صورة الغلاف | الإصدار / التحديث المتوافق | المصدر المجرب | الحجم | رابط التحميل المباشر |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Marvel's Spider-Man Remastered** | <img src="assets/spiderman_remastered.jpg" width="130" /> | **v3.618.0.0** | مكركة (DODI-Repacks) | **114 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/SpiderMan_Remastered_Arabic.zip) |
-| **Tails of Iron** | <img src="assets/tails_of_iron.jpg" width="130" /> | **أحدث إصدار (Build 20410601)** | رسمية (Steam) | **113 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Tails_of_Iron_Arabic.zip) |
-| **Anomaly Agent** | <img src="assets/anomaly_agent.jpg" width="130" /> | **v1.1.0.07 (Build 15689795)** | رسمية (Steam) | **249 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Anomaly_Agent_Arabic.zip) |
-| **Anomaly President** | <img src="assets/anomaly_president.jpg" width="130" /> | **v0.5.0 (v0.5.0.11)** | مكركة (GameDrive.org) | **298 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Anomaly_President_Arabic.zip) |
-| **Pokémon Pokopia** | <img src="assets/pokemon_pokopia.jpg" width="130" /> | **v3.0.0 (Recompia)** | Switch 2 (Recompia) | **39.5 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Pokopia-Arabic-v1.0-Recompia.zip) |
-| **Tales of Vesperia: Definitive Edition** | <img src="assets/tales_of_vesperia.jpg" width="130" /> | **Definitive Edition** | مكركة (ElAmigos) | **38.2 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Tales_of_Vesperia_DE_Arabic.zip) |
+| **Marvel's Spider-Man Remastered** | <img src="assets/spiderman_remastered.jpg" width="130" /> | **v3.618.0.0** | مكركة (DODI-Repacks) | **114 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/SpiderMan_Remastered_Arabic.zip) |
+| **Tails of Iron** | <img src="assets/tails_of_iron.jpg" width="130" /> | **أحدث إصدار (Build 20410601)** | رسمية (Steam) | **113 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Tails_of_Iron_Arabic.zip) |
+| **Anomaly Agent** | <img src="assets/anomaly_agent.jpg" width="130" /> | **v1.1.0.07 (Build 15689795)** | رسمية (Steam) | **249 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Anomaly_Agent_Arabic.zip) |
+| **Anomaly President** | <img src="assets/anomaly_president.jpg" width="130" /> | **v0.5.0 (v0.5.0.11)** | مكركة (GameDrive.org) | **298 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Anomaly_President_Arabic.zip) |
+| **Pokémon Pokopia** | <img src="assets/pokemon_pokopia.jpg" width="130" /> | **v3.0.0 (Recompia)** | Switch 2 (Recompia) | **39.5 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Pokopia-Arabic-v1.0-Recompia.zip) |
+| **Tales of Vesperia: Definitive Edition** | <img src="assets/tales_of_vesperia.jpg" width="130" /> | **Definitive Edition** | مكركة (ElAmigos) | **38.2 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Tales_of_Vesperia_DE_Arabic.zip) |
 
 ---
 
@@ -39,7 +39,7 @@
   * تعديل نظيف لملفات الأرشيف (`toc` و `mod0`).
   * متوافق مع نسخ Steam ونسخ الـ Repack (مثل DODI).
   * نسخ احتياطي واستعادة بضغطة زر.
-* **التحميل**: [SpiderMan_Remastered_Arabic.zip](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/SpiderMan_Remastered_Arabic.zip)
+* **التحميل**: [SpiderMan_Remastered_Arabic.zip](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/SpiderMan_Remastered_Arabic.zip)
 
 ---
 
@@ -51,7 +51,7 @@
   * خط عربي متصل بالكامل وبدون أي تقطيع.
   * محاذاة دقيقة ومريحة لإحصائيات العتاد والمقاومات.
   * تنسيق متوازن لبطاقات المهام اليومية وقوائم الحدادة.
-* **التحميل**: [Tails_of_Iron_Arabic.zip](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Tails_of_Iron_Arabic.zip)
+* **التحميل**: [Tails_of_Iron_Arabic.zip](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Tails_of_Iron_Arabic.zip)
 
 ---
 
@@ -63,7 +63,7 @@
   * خط عربي مدمج عالي الوضوح متناسق مع فن البكسل.
   * دعم كامل للكتابة والاتجاه من اليمين إلى اليسار (RTL).
   * معالجة دقيقة لجميع المتغيرات والأرقام وأسماء الشخصيات.
-* **التحميل**: [Anomaly_Agent_Arabic.zip](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Anomaly_Agent_Arabic.zip)
+* **التحميل**: [Anomaly_Agent_Arabic.zip](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Anomaly_Agent_Arabic.zip)
 
 ---
 
@@ -75,7 +75,7 @@
   * ظهور سليم لكافة عناوين مناطق خريطة العالم.
   * توسيط تلقائي لأزرار الاختيارات والتأكيد (نعم / لا).
   * دعم كتابة متصلة وسلسة بالكامل.
-* **التحميل**: [Anomaly_President_Arabic.zip](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Anomaly_President_Arabic.zip)
+* **التحميل**: [Anomaly_President_Arabic.zip](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Anomaly_President_Arabic.zip)
 
 ---
 
@@ -83,7 +83,7 @@
 * **الوصف**: تعريب لعبة Pokémon Pokopia لنسخة Switch 2 على مشغّل Recompia.
 * **الإصدار المتوافق**: `v3.0.0` (`0400A3A01EE4C000`).
 * **المصدر المجرب**: Recompia (Switch 2).
-* **التحميل**: [Pokopia-Arabic-v1.0-Recompia.zip](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Pokopia-Arabic-v1.0-Recompia.zip)
+* **التحميل**: [Pokopia-Arabic-v1.0-Recompia.zip](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Pokopia-Arabic-v1.0-Recompia.zip)
 
 ---
 
@@ -96,7 +96,7 @@
   * إصلاح مشكلة الخطوط الأفقية فوق الحروف العربية (تنظيف الشرائح البيضاء في `BC7`).
   * تحسين تشابك وترابط الحروف العربية في المحادثات الجانبية والحوارات (`FontTex*.qfn`).
   * نسخ احتياطي واستعادة للأصل بضغطة زر واحدة داخل `_ArabicBackup`.
-* **التحميل**: [Tales_of_Vesperia_DE_Arabic.zip](https://github.com/9jfcc/Ta3reebat/releases/download/v1.0.0/Tales_of_Vesperia_DE_Arabic.zip)
+* **التحميل**: [Tales_of_Vesperia_DE_Arabic.zip](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Tales_of_Vesperia_DE_Arabic.zip)
 
 ---
 
