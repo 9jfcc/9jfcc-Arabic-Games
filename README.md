@@ -25,6 +25,7 @@
 | **Anomaly President** | <img src="assets/anomaly_president.jpg" width="130" /> | **v0.5.0 (v0.5.0.11)** | مكركة (GameDrive.org) | **298 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Anomaly_President_Arabic.zip) |
 | **Pokémon Pokopia** | <img src="assets/pokemon_pokopia.jpg" width="130" /> | **v3.0.0 (Recompia)** | Switch 2 (Recompia) | **39.5 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Pokopia-Arabic-v1.0-Recompia.zip) |
 | **Tales of Vesperia: Definitive Edition** | <img src="assets/tales_of_vesperia.jpg" width="130" /> | **Definitive Edition** | مكركة (ElAmigos) | **26.7 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Tales_of_Vesperia_DE_Arabic.zip) |
+| **Amnesia: Rebirth** | <img src="assets/amnesia_rebirth.jpg" width="130" /> | **v1.40 (MULTi7)** | مكركة (ElAmigos) | **12.2 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Amnesia_Rebirth_Arabic.zip) |
 
 ---
 
@@ -97,6 +98,20 @@
   * تحسين تشابك وترابط الحروف العربية في المحادثات الجانبية والحوارات (`FontTex*.qfn`).
   * نسخ احتياطي واستعادة للأصل بضغطة زر واحدة داخل `_ArabicBackup`.
 * **التحميل**: [Tales_of_Vesperia_DE_Arabic.zip](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Tales_of_Vesperia_DE_Arabic.zip)
+
+---
+
+### 7. Amnesia: Rebirth
+* **الوصف**: تعريب كامل وشامل للعبة **Amnesia: Rebirth** (4,558 نصاً) يشمل القوائم والإعدادات وشاشات التحميل والمذكرات والرسائل والتلميحات وحوارات القصة كاملةً.
+* **الإصدار المتوافق**: `v1.40` (MULTi7).
+* **المصدر المجرب**: **مكركة (ElAmigos)**.
+* **المميزات**:
+  * يُضاف كخيار لغة مستقل باسم **«العربية»** دون استبدال اللغة الإنجليزية (`Options → Game → Language`).
+  * إضافة خطوط عربية عالية الوضوح لجميع خطوط اللعبة الـ 21 (بما فيها كراسة الرسم وأسطوانات الذكريات).
+  * باتش RTL v4 ذكي لـ `AmnesiaRebirth.exe` لدعم الكتابة التدريجية (`Animate Subtitles`) وأسماء الشخصيات من اليمين لليسار مع بقاء الإنجليزية من اليسار لليمين.
+  * تقسيم منطقي للأسطر الطويلة بالعرض الدقيق للبكسل ومحاذاة يمينية تلقائية للقوائم والمذكرات وشاشات التحميل.
+  * نسخ احتياطي واستعادة للأصل بضغطة زر واحدة داخل `_ArabicBackup`.
+* **التحميل**: [Amnesia_Rebirth_Arabic.zip](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Amnesia_Rebirth_Arabic.zip)
 
 ---
 
