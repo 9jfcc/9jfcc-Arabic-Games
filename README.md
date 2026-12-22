@@ -26,6 +26,7 @@
 | **Pokémon Pokopia** | <img src="assets/pokemon_pokopia.jpg" width="130" /> | **v3.0.0 (Recompia)** | Switch 2 (Recompia) | **39.5 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Pokopia-Arabic-v1.0-Recompia.zip) |
 | **Tales of Vesperia: Definitive Edition** | <img src="assets/tales_of_vesperia.jpg" width="130" /> | **Definitive Edition** | مكركة (ElAmigos) | **26.7 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Tales_of_Vesperia_DE_Arabic.zip) |
 | **Amnesia: Rebirth** | <img src="assets/amnesia_rebirth.jpg" width="130" /> | **v1.40 (MULTi7)** | مكركة (ElAmigos) | **12.2 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Amnesia_Rebirth_Arabic.zip) |
+| **The Secret Saturdays: Beasts of the 5th Sun** | <img src="assets/secret_saturdays.jpg" width="130" /> | **PSP — USA (ULUS-10443)** | موقع Vimm (الريجون الأمريكي) | **23.7 MB** | [⬇️ **تحميل التعريب**](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Secret_Saturdays_Arabic.zip) |
 
 ---
 
@@ -112,6 +113,19 @@
   * تقسيم منطقي للأسطر الطويلة بالعرض الدقيق للبكسل ومحاذاة يمينية تلقائية للقوائم والمذكرات وشاشات التحميل.
   * نسخ احتياطي واستعادة للأصل بضغطة زر واحدة داخل `_ArabicBackup`.
 * **التحميل**: [Amnesia_Rebirth_Arabic.zip](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Amnesia_Rebirth_Arabic.zip)
+
+---
+
+### 8. The Secret Saturdays: Beasts of the 5th Sun
+* **الوصف**: تعريب كامل وشامل للعبة **The Secret Saturdays: Beasts of the 5th Sun** على محاكي **PPSSPP** (1,055 نصاً / 14,901 سجلاً داخل ملفات اللعبة) يشمل القوائم والإعدادات والأزرار وحوارات القصة ومقاطع الفيديو والمكالمات الصوتية والنصائح.
+* **الإصدار / الريجون المتوافق**: **PSP — أمريكي (USA / `ULUS-10443`)**.
+* **المصدر المجرب**: موقع **Vimm's Lair (vimm.net)** — الريجون الأمريكي.
+* **المميزات**:
+  * خط عربي مدمج وواضح مع التفاف منطقي للأسطر ومحاذاة محسّنة.
+  * إصلاح كامل لمشكلة التشويش الصوتي (Audio Static Fix).
+  * باتش خفيف ومضغوط بـ LZMA (بحجم **23.7 MB** فقط بدل رفع ملف الـ ISO الكامل).
+  * نسخ احتياطي واستعادة لملف الـ ISO الأصلي بضغطة زر واحدة داخل `_ArabicBackup`.
+* **التحميل**: [Secret_Saturdays_Arabic.zip](https://github.com/9jfcc/9jfcc-Arabic-Games/releases/download/v1.0.0/Secret_Saturdays_Arabic.zip)
 
 ---
 
